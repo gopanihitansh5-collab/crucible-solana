@@ -1,0 +1,2 @@
+example/** -text
+*.mjs text eol=lf
